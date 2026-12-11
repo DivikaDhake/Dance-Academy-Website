@@ -1,0 +1,31 @@
+*.py[cod]
+*.sqlite3-*
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database
+*.sqlite3
+*.sqlite3-journal
+
+# Sensitive environment variables
+.env
+.env.*
+!.env.example
+
+# Generated static files
+staticfiles/
+
+# Editor files
+.vscode/
+.idea/
+
+# ZIP archives
+*.zip
+
+# Deployment configuration
+.vercel/
