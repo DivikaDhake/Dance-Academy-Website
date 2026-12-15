@@ -7,23 +7,14 @@ Original Django diploma project, updated with a simple responsive public website
 ### Homepage
 ![Homepage](screenshots/szhomepage.png)
 
-### About Us
+### Registration
 ![Registration](screenshots/szregistrationpage.png)
 
-### Dance Classes
+### Mobile View
 ![Mobile View](screenshots/szmobview.png)
 
-### Contact Us
+### Admin Login
 ![Admin Login](screenshots/szadmindashboard.png)
-
-<p align="center">
-  <img src="screenshots/szhomepage.png" width="48%">
-  <img src="screenshots/szregistrationpage.png" width="48%">
-</p>
-<p align="center">
-  <img src="screenshots/szmobview.png" width="48%">
-  <img src="screenshots/szadmindashboard.png" width="48%">
-</p>
 
 
 ## Run locally (Windows PowerShell)
