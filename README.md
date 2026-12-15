@@ -32,6 +32,10 @@ python manage.py test
 python manage.py runserver
 ```
 
+# Live Demo
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://stepzone-dance-academy.vercel.app/)
+
+
 Open http://127.0.0.1:8000/. Public pages do not require login. The small Admin login link in the footer opens /manage_students/. Enter the username and password created with createsuperuser. The portal supports student search/edit/delete, pricing and offers, academy contact details, coach add/edit/delete, password change and logout. Only active superusers who are staff can access the portal. No fixed password is provided.
 
 The new migration copies the original published coach details, address, email and pricing text into editable database records. Verify or replace these example-looking details before publishing. The old About page said founded in 2024 and over a decade of activity; only the stated founding year is retained. Original photos and six dance styles are retained. No student database or Git history is included for privacy. To keep existing local records, back up your old database and copy it into this project locally before migrate, never into GitHub. Old custom-password sessions no longer grant access. Rotate the formerly exposed password anywhere it was reused.
