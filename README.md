@@ -2,6 +2,30 @@
 
 Original Django diploma project, updated with a simple responsive public website and a separate administrator portal. HTML, CSS, Python, Django and SQLite are retained. Original student model and migrations are preserved.
 
+## 📸 Website Screenshots
+
+### Homepage
+![Homepage](screenshots/szhomepage.png)
+
+### About Us
+![Registration](screenshots/szregistrationpage.png)
+
+### Dance Classes
+![Mobile View](screenshots/szmobview.png)
+
+### Contact Us
+![Admin Login](screenshots/szadmindashboard.png)
+
+<p align="center">
+  <img src="screenshots/szhomepage.png" width="48%">
+  <img src="screenshots/szregistrationpage.png" width="48%">
+</p>
+<p align="center">
+  <img src="screenshots/szmobview.png" width="48%">
+  <img src="screenshots/szadmindashboard.png" width="48%">
+</p>
+
+
 ## Run locally (Windows PowerShell)
 
 Use Python 3.10 or newer, preferably 3.12 or 3.13. From the folder containing manage.py:
